@@ -98,10 +98,10 @@
 
 ### Module 4 🔁 Loops
 - [x] 4.1 `while` loops, counters, `break`
-- [ ] 4.2 `for` loops & `range()`
-- [ ] 4.3 `break`, `continue`, and the strange `for...else`
-- [ ] 4.4 Nested loops, `enumerate()`, `zip()`
-- [ ] ⚔️ **Boss: Guess the Number:** with limited attempts, hot/cold hints, and replay
+- [x] 4.2 `for` loops & `range()`
+- [x] 4.3 `break`, `continue`, and the strange `for...else`
+- [x] 4.4 Nested loops, `enumerate()`, `zip()`
+- [x] ⚔️ **Boss: Guess the Number:** with limited attempts, hot/cold hints, and replay
 > 💡 *Later:* training an ML model is literally a loop over epochs.
 
 ### Module 5 🎒 Collections
